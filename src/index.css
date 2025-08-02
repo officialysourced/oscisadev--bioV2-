@@ -1,0 +1,93 @@
+:root {
+  font-family: 'Rubik', Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-image: url("https://github.com/rose-pine/wallpapers/blob/main/bay.JPG?raw=true");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.about p {
+  color: #d1d5db;
+  font-size: 0.2in;
+  margin-left: 0.7in;
+  max-width: 6in;
+}
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  cursor: url("/public/vite.svg") 16 16, auto;
+}
+* :hover {
+  cursor: url("https://cur.cursors-4u.net/cursors/cur-2/cur120.cur"), auto;
+}
+.navbar svg:hover {
+  cursor: url("https://cur.cursors-4u.net/cursors/cur-2/cur120.cur"), auto;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+}
+
+.about {
+  background-color: rgb(25, 23, 36);
+  height: 3in;
+  width: 9in;
+  padding: 2rem;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  border-radius: 25px;  
+  width: auto;
+  height: auto;
+}
+
+.about h1 {
+  font-size: 0.8in;
+  color: #d1d5db;
+  margin-bottom: 1.6in;
+  margin-left: 0.1in;
+}
+
+.navbar {
+  background-color: rgb(25, 23, 36);
+  width: 3in;
+  margin-left: 3.2in;
+  border-radius: 10px;
+  padding: 1px;
+  margin-bottom: 0.2px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 75px;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+.navbar svg {
+  color: #ffffffff;
+  font-size: 0.4in;
+  padding: 0.1in;
+  transition: color 0.3s ease, transform 0.3s ease;
+  cursor: pointer;
+}
+
+.navbar svg:hover {
+  color: #d1d5db;
+}
